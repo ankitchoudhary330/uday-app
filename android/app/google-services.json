@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "816325053766",
+    "project_id": "uday-happy",
+    "storage_bucket": "uday-happy.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816325053766:android:0970afb2a7666ebedaa947",
+        "android_client_info": {
+          "package_name": "com.uday.happy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816325053766-1i09sj16ad3520ddei3oe9i6c89britk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX4T_K1vRWlcbjcEM93hW0FRpMOQVmDNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816325053766-1i09sj16ad3520ddei3oe9i6c89britk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
